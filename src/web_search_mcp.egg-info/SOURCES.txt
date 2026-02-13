@@ -1,0 +1,15 @@
+README.md
+pyproject.toml
+src/web_search_mcp/__init__.py
+src/web_search_mcp/fetch.py
+src/web_search_mcp/search.py
+src/web_search_mcp/server.py
+src/web_search_mcp.egg-info/PKG-INFO
+src/web_search_mcp.egg-info/SOURCES.txt
+src/web_search_mcp.egg-info/dependency_links.txt
+src/web_search_mcp.egg-info/entry_points.txt
+src/web_search_mcp.egg-info/requires.txt
+src/web_search_mcp.egg-info/top_level.txt
+tests/test_fetch.py
+tests/test_mcp_integration.py
+tests/test_search.py

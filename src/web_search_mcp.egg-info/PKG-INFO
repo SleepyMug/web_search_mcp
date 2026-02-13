@@ -1,0 +1,73 @@
+Metadata-Version: 2.4
+Name: web-search-mcp
+Version: 0.1.0
+Summary: A small MCP server exposing web_search and visit_webpage tools.
+Requires-Python: >=3.10
+Description-Content-Type: text/markdown
+Requires-Dist: mcp
+Requires-Dist: requests>=2.31.0
+Requires-Dist: markdownify>=0.11.6
+Provides-Extra: test
+Requires-Dist: pytest>=8.0.0; extra == "test"
+
+# web-search-mcp
+
+Simple MCP server exposing:
+
+1. `web_search`
+2. `visit_webpage`
+
+It is built with `FastMCP` and runs in Streamable HTTP mode by default.
+
+## Install
+
+```bash
+pip install -e .
+```
+
+## Run
+
+```bash
+web-search-mcp
+```
+
+Default endpoint:
+
+`http://127.0.0.1:8000/mcp`
+
+## Config
+
+Set via environment variables:
+
+- `WEB_SEARCH_MCP_TRANSPORT` (default: `streamable-http`, alternative: `stdio`)
+- `WEB_SEARCH_MCP_HOST` (default: `127.0.0.1`)
+- `WEB_SEARCH_MCP_PORT` (default: `8000`)
+- `WEB_SEARCH_MCP_SEARCH_ENGINE` (default: `bing`, alternative: `duckduckgo`)
+- `WEB_SEARCH_MCP_MAX_RESULTS` (default: `10`)
+- `WEB_SEARCH_MCP_REQUEST_TIMEOUT_SECONDS` (default: `20`)
+- `WEB_SEARCH_MCP_PAGE_MAX_OUTPUT_CHARS` (default: `40000`)
+
+Example (switch to DuckDuckGo):
+
+```bash
+WEB_SEARCH_MCP_SEARCH_ENGINE=duckduckgo web-search-mcp
+```
+
+## Use with smolagents
+
+```python
+from smolagents import MCPClient, CodeAgent
+
+server_params = {"url": "http://127.0.0.1:8000/mcp", "transport": "streamable-http"}
+
+with MCPClient(server_params) as tools:
+    agent = CodeAgent(tools=tools, model=model, add_base_tools=True)
+    agent.run("Find the latest updates about MCP.")
+```
+
+## Tests
+
+```bash
+pytest -q
+```
+
