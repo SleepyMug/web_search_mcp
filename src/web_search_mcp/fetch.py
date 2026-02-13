@@ -1,3 +1,8 @@
+# Portions of this file are adapted from:
+# https://github.com/huggingface/smolagents/blob/main/src/smolagents/default_tools.py
+# (Apache License 2.0, copyright The HuggingFace Inc. team).
+# See NOTICE and LICENSES/Apache-2.0-smolagents.txt for details.
+
 from __future__ import annotations
 
 import re
@@ -37,4 +42,3 @@ def visit_webpage_markdown(
         return f"Error fetching the webpage: {exc}"
     except Exception as exc:  # noqa: BLE001
         return f"An unexpected error occurred: {exc}"
-

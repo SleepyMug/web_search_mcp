@@ -1,3 +1,8 @@
+# Portions of this file are adapted from:
+# https://github.com/huggingface/smolagents/blob/main/src/smolagents/default_tools.py
+# (Apache License 2.0, copyright The HuggingFace Inc. team).
+# See NOTICE and LICENSES/Apache-2.0-smolagents.txt for details.
+
 from __future__ import annotations
 
 from dataclasses import dataclass
@@ -157,4 +162,3 @@ def web_search_markdown(
     if not results:
         raise ValueError(f"No results found for query: {query!r}")
     return format_search_results(results)
-

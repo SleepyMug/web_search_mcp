@@ -83,3 +83,15 @@ For a minimal FastMCP server/tool declaration structure.
 
 5. `https://github.com/huggingface/smolagents/blob/main/docs/source/en/tutorials/tools.md`
 For smolagents MCP client connection examples.
+
+## License And Compliance Notes
+
+This repository now includes explicit third-party compliance files for the `smolagents`-derived portions:
+
+- `NOTICE`
+- `LICENSES/Apache-2.0-smolagents.txt`
+
+Adapted code is marked directly in:
+
+- `src/web_search_mcp/search.py`
+- `src/web_search_mcp/fetch.py`

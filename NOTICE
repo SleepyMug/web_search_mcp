@@ -1,0 +1,30 @@
+web-search-mcp Third-Party Notice
+=================================
+
+This project contains portions adapted from:
+
+- Project: smolagents
+- Upstream: https://github.com/huggingface/smolagents
+- License: Apache License, Version 2.0
+- Upstream copyright: The HuggingFace Inc. team
+
+Adapted files in this repository include:
+
+- src/web_search_mcp/search.py
+- src/web_search_mcp/fetch.py
+
+Primary upstream reference used for these adaptations:
+
+- https://github.com/huggingface/smolagents/blob/main/src/smolagents/default_tools.py
+
+Modifications in this repository include, among other changes:
+
+- Refactoring into standalone helper functions and modules
+- MCP-server-specific configuration and integration
+- Additional parsing helpers and tests
+- Error-handling and formatting adjustments for this project
+
+The full Apache-2.0 license text used by the upstream project is provided at:
+
+- LICENSES/Apache-2.0-smolagents.txt
+

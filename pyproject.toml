@@ -7,6 +7,7 @@ name = "web-search-mcp"
 version = "0.1.0"
 description = "A small MCP server exposing web_search and visit_webpage tools."
 readme = "README.md"
+license = {text = "Apache-2.0"}
 requires-python = ">=3.10"
 dependencies = [
   "mcp",
@@ -24,6 +25,7 @@ web-search-mcp = "web_search_mcp.server:run_server"
 
 [tool.setuptools]
 package-dir = {"" = "src"}
+license-files = ["NOTICE", "LICENSES/Apache-2.0-smolagents.txt"]
 
 [tool.setuptools.packages.find]
 where = ["src"]
